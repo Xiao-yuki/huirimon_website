@@ -12,6 +12,8 @@
 }
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 html {
   scroll-behavior: smooth;
@@ -138,7 +140,6 @@ button {
   font-size: .82rem;
   font-weight: 700;
   letter-spacing: .12em;
-  /* text-transform: uppercase; */
 }
 .eyebrow::before {
   content: "";
@@ -213,6 +214,7 @@ h1 {
 }
 .socials {
   display: flex;
+  font-weight: bold;
   gap: 18px;
   margin-top: 27px;
 }
@@ -540,6 +542,13 @@ footer {
   opacity: 1;
   transform: translate(-50%, 0);
 }
+/* 電腦版 */
+@media (min-width: 560px) {
+  .mobile-only {
+    display: none !important;
+  }
+}
+/* 平板版 */
 @media (max-width: 800px) {
   .hero-grid {
     grid-template-columns: 1fr;
@@ -556,7 +565,11 @@ footer {
     gap: 22px;
   }
 }
+/* 手機版 */
 @media (max-width: 560px) {
+  .computer-only {
+    display: none !important;
+  }
   .container {
     width: min(100% - 36px, var(--max));
   }
@@ -590,9 +603,38 @@ footer {
   }
   .hero-grid {
     padding-block: 48px;
+
+    height: calc(100svh - 64px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+  }
+  .hero-copy-1 {
+    position: sticky;
+    top: 0;
+    padding: 12px 0;
+  }
+  .hero-copy-2 {
+    margin-top: auto;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--blue-light);
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+  }
+  .eyebrow::before {
+    display: none;
   }
   h1 {
     font-size: 4.2rem;
+  }
+  .socials a {
+    font-size: .7rem;
   }
   .hero-art {
     min-height: 250px;
@@ -631,6 +673,10 @@ footer {
     flex-direction: column;
     justify-content: center;
     padding-block: 20px;
+    gap: 5px;
+  }
+  .footer-socials {
+    display: block;
   }
 }
 @media (prefers-reduced-motion: reduce) {
