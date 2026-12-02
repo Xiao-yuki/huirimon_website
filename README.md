@@ -14,15 +14,15 @@
 -   **首頁主視覺**：展示 Huirimon AI VTuber & Huiribye 品牌資訊。
 -   **近期影片**：呈現三部 YouTube 影片及其連結。
 -   **關於我們**：包含「灰檸檬」與「灰理白」的介紹區塊。
--   **社群連結**：提供
-    YouTube、Twitch、Instagram、Threads、X（Twitter）及 Discord 入口。
+-   **社群連結**：提供 YouTube、Twitch、Instagram、Threads、X（Twitter）及 Discord 入口。
 -   **響應式版面**：針對桌面與手機螢幕調整導覽列及內容排列。
 -   **頁尾年份**：由 JavaScript 自動更新年份。
 
 ### 待做清單
 
--   灰檸檬跟灰理白的介紹還沒寫
--   手機板的畫面還需要調整，尤其是HOME，以及about, contact
+-   灰檸檬跟灰理白的介紹還沒寫，考慮交給其他人寫
+-   手機板的畫面還需要調整，不過大致能用
+-   平板版還須調整
 
 ## 使用技術
 
